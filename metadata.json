@@ -1,0 +1,6 @@
+{
+  "name": "Jizdan — Dual-Currency Finance",
+  "description": "Offline-first IQD & USD personal finance, expense, budget, and debt tracker for Kurdistan and Iraq with Kurdish Sorani (RTL), Arabic, and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
